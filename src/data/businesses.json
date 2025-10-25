@@ -1,0 +1,59 @@
+{
+  "bedouin-seas": {
+    "name": "BEDOUIN SEAS",
+    "slug": "bedouin-seas",
+    "description": "Sustainable clothing and ceramic company creating eco-friendly fashion and handcrafted pottery",
+    "category": "Manufacturing",
+    "subcategory": "Sustainable Fashion & Ceramics",
+    "areaServed": "Palm Desert, CA and globally",
+    "address": {
+      "street": "PO BOX 3962",
+      "city": "Palm Desert",
+      "state": "CA",
+      "zipCode": "92260",
+      "country": "US"
+    },
+    "contact": {
+      "phone": "(760) 555-0123",
+      "email": "hello@bedouinseas.com",
+      "website": "https://bedouinseas.com"
+    },
+    "hours": {
+      "weekdays": "9:00 AM - 6:00 PM",
+      "weekends": "10:00 AM - 4:00 PM",
+      "holidays": "Closed on major holidays"
+    },
+    "social": {
+      "instagram": "https://instagram.com/bedouinseas",
+      "facebook": "https://facebook.com/bedouinseas",
+      "website": "https://bedouinseas.com"
+    },
+    "mapLink": "https://maps.google.com/?q=Palm+Desert,+CA+92260",
+    "brandVoice": "Friendly & Sustainable",
+    "brandVibe": "Eco-conscious, artisanal, globally-minded",
+    "faqs": [
+      {
+        "question": "What makes your clothing sustainable?",
+        "answer": "We use organic cotton, recycled materials, and natural dyes. All our garments are made with minimal environmental impact and fair trade practices."
+      },
+      {
+        "question": "Do you ship internationally?",
+        "answer": "Yes! We ship our sustainable clothing and handcrafted ceramics worldwide. Shipping is carbon-neutral for all international orders."
+      },
+      {
+        "question": "Are your ceramics food-safe?",
+        "answer": "Absolutely! All our ceramic pieces are food-safe, lead-free, and finished with non-toxic glazes. Perfect for daily use and special occasions."
+      }
+    ],
+    "localPartners": [
+      "Palm Desert Chamber of Commerce",
+      "Coachella Valley Art Center"
+    ],
+    "schemaType": "Organization",
+    "images": {
+      "logo": "/images/bedouin-seas-logo.png",
+      "hero": "/images/sustainable-clothing-ceramics.jpg",
+      "products": "/images/handcrafted-ceramics.jpg"
+    }
+  }
+}
